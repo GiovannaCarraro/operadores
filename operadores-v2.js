@@ -19,6 +19,7 @@ function Somar() {
     //     </ul>
     // `;  
     const resultado = document.getElementById('resultado');
+    console.log(resultado);
     resultado.innerHTML = 
     `
     <h2>Memória de Cálculo</h2>
